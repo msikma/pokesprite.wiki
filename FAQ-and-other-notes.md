@@ -1,0 +1,39 @@
+Notes
+-----
+
+We've attempted to make the icon package complete and consistent. In the few cases where icons fit multiple categories, we've made duplicates. (Such as *King's Rock*, which can be found under `icons/evo-item` and `icons/hold-item`.)
+
+Icons of unknown origin:
+
+* `icons/key-item/lost-item-mimejr.png`
+
+Unofficial icons (see FAQ):
+
+* `icons/hm/fighting.png`
+
+Frequently Asked Questions
+--------------------------
+
+###### Q: There's not supposed to be a Fighting type HM in Generation VI. Why is there an icon of it?
+
+A: Previous generations did have Rock Smash as an HM rather than a TM. But rather than use an old icon, we've custom made an icon in Generation VI style for consistency purposes, as all other icons are in that same style.
+
+###### Q: Where did the shiny Pokémon box icons come from?
+
+A: They were custom made. No Pokémon game has ever had official ones.
+
+###### Q: Were the icons modified in any way?
+
+A: All icons were, if necessary, padded to the Generation VI icon size of 30x30 (up from 24x24) for consistency purposes.
+
+###### Q: Are the shiny Pokémon icons just palette swaps?
+
+A: Most are, but some aren't. The goal was to make icons that have the same visual quality as the originals, except with shiny colors. Due to the way pixel art works, that meant pure recolors were sometimes impossible. For example, any Pokémon that has its colors changed from something dark to something bright usually needed extra shades of gray.
+
+Occasionally, the design itself also necessitated changes to specific areas rather than simply all pixels with those colors. In short, a good deal of them, particularly in later generations, were more work than just palette swapping.
+
+In any case, we've attempted to maintain the basic visual style.
+
+###### Q: Why does this system use JS to make the images show up instead of CSS?
+
+CSS wasn't efficient enough because of the huge amount of rules. IE9 in particular can't process more than 1024 rules per CSS file, and even in decent browsers it wasn't very efficient either. So now the CSS contains the most basic attributes and the sizes for each icon set. The coordinates of each icon are set through JS. The disadvantage is that this makes the system unusable for people who browse without JS enabled. However, these days that is a [very tiny fraction](https://gds.blog.gov.uk/2013/10/21/how-many-people-are-missing-out-on-javascript-enhancement/). (And, although it'd be nice to support that fraction too, it just doesn't seem like there's a feasible way to do so.)
