@@ -1,5 +1,5 @@
 Icon Overview
-=============
+-------------
 
 The following list is a complete overview of all icons and the HTML necessary to display them. Hover over an icon to see its file path.
 
