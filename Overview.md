@@ -1,9 +1,9 @@
 Icon Overview
 -------------
 
-The following list is a complete overview of all icons and the HTML necessary to display them. Hover over an icon to see its file path.
+The following list is a complete overview of all icons and the HTML necessary to display them.
 
-To include an icon in an HTML page, use <code>&lt;span class="<u>class</u>"&gt;&lt;/span&gt;</code> and replace <u>class</u> with a value from the class row below. See the `README` file for more information on different usage methods.
+Hover over an icon to see its file path. To include an icon in an HTML page, use <code>&lt;span class="<u>class</u>"&gt;&lt;/span&gt;</code> and replace <u>class</u> with a value from the class row below. See the `README` file for more information on different usage methods.
 
 | Dex  | Name        | &nbsp;Icon&nbsp;                                                                                                                                                                                               | Class                                                         |
 |:---- |:----------- |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------- |
