@@ -1,5 +1,5 @@
-Icon Overview (#669-#721 and other icons)
------------------------------------------
+Icon Overview (#669–#721 and misc)
+----------------------------------
 
 The following list is an overview of the icons and the HTML necessary to display them.
 
