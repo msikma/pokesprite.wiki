@@ -1,6 +1,3 @@
-Icon Overview (#669–#721 and misc)
-----------------------------------
-
 The following list is an overview of the icons and the HTML necessary to display them.
 
 Hover over an icon to see its file path. To include an icon in an HTML page, use <code>&lt;span class="<u>class</u>"&gt;&lt;/span&gt;</code> and replace <u>class</u> with a value from the class row below. See the `README` file for more information on different usage methods.
