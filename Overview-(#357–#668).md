@@ -898,3 +898,5 @@ Hover over an icon to see its file path. To include an icon in an HTML page, use
 | #668 | Pyroar      | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/regular/female/pyroar.png" alt="Pyroar" title="icons/pokemon/regular/female/pyroar.png" width="40" height="30" />                      | **`pkspr pkmn-pyroar gender-female`**                         |
 | #668 | Pyroar      | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/shiny/pyroar.png" alt="Pyroar" title="icons/pokemon/shiny/pyroar.png" width="40" height="30" />                                        | **`pkspr pkmn-pyroar color-shiny`**                           |
 | #668 | Pyroar      | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/shiny/female/pyroar.png" alt="Pyroar" title="icons/pokemon/shiny/female/pyroar.png" width="40" height="30" />                          | **`pkspr pkmn-pyroar color-shiny gender-female`**             |
+
+[Next page](https://github.com/msikma/pokesprite/wiki/Overview-(%23669%E2%80%93%23721-and-misc))
