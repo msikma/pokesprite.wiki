@@ -2,6 +2,8 @@ The following list is an overview of the icons and the HTML necessary to display
 
 Hover over an icon to see its file path. To include an icon in an HTML page, use <code>&lt;span class="<u>class</u>"&gt;&lt;/span&gt;</code> and replace <u>class</u> with a value from the class row below. See the `README` file for more information on different usage methods.
 
+[Previous page](https://github.com/msikma/pokesprite/wiki/Overview-(%23001%E2%80%93%23356))
+
 | Dex  | Name        | &nbsp;Icon&nbsp;                                                                                                                                                                                               | Class                                                         |
 |:---- |:----------- |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------- |
 | #357 | Tropius     | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/regular/tropius.png" alt="Tropius" title="icons/pokemon/regular/tropius.png" width="40" height="30" />                                 | **`pkspr pkmn-tropius`**                                      |
