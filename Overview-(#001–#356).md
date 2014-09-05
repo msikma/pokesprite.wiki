@@ -900,3 +900,5 @@ Hover over an icon to see its file path. To include an icon in an HTML page, use
 | #355 | Duskull     | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/shiny/duskull.png" alt="Duskull" title="icons/pokemon/shiny/duskull.png" width="40" height="30" />                                     | **`pkspr pkmn-duskull color-shiny`**                          |
 | #356 | Dusclops    | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/regular/dusclops.png" alt="Dusclops" title="icons/pokemon/regular/dusclops.png" width="40" height="30" />                              | **`pkspr pkmn-dusclops`**                                     |
 | #356 | Dusclops    | <img src="https://raw.github.com/msikma/pokesprite/master/icons/pokemon/shiny/dusclops.png" alt="Dusclops" title="icons/pokemon/shiny/dusclops.png" width="40" height="30" />                                  | **`pkspr pkmn-dusclops color-shiny`**                         |
+
+[Next page](https://github.com/msikma/pokesprite/wiki/Overview-(%23357%E2%80%93%23668))
