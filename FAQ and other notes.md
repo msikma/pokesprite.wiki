@@ -13,6 +13,10 @@ A: They were custom made. No Pokémon game has ever had official ones.
 
 A: All icons were, if necessary, padded to the Generation VI icon size of 30x30 (up from 24x24) for consistency purposes.
 
+###### Q: What are those Pokémon silhouette icons in the full icon spritesheet?
+
+A: This has been asked surprisingly many times. These are the "body style" icons used in the Pokédex, e.g. bipedal tailed, head with arms, quadruped, et cetera.
+
 ###### Q: Are the shiny Pokémon icons just palette swaps?
 
 A: Most are, but some aren't. The goal was to make icons that have the same visual quality as the originals, except with shiny colors. Due to the way pixel art works, that meant pure recolors were sometimes impossible. For example, any Pokémon that has its colors changed from something dark to something bright usually needed extra shades of gray.
