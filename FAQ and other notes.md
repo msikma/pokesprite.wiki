@@ -29,6 +29,48 @@ In any case, we've attempted to maintain the basic visual style.
 
 CSS wasn't efficient enough because of the huge amount of rules. IE9 in particular can't process more than 1024 rules per CSS file, and even in decent browsers it wasn't very efficient either. So now the CSS contains the most basic attributes and the sizes for each icon set. The coordinates of each icon are set through JS. The disadvantage is that this makes the system unusable for people who browse without JS enabled. However, these days that is a [very tiny fraction](https://gds.blog.gov.uk/2013/10/21/how-many-people-are-missing-out-on-javascript-enhancement/). (And, although it'd be nice to support that fraction too, it just doesn't seem like there's a feasible way to do so.)
 
+Changes since ORAS
+------------------
+
+ORAS saw a number of icon changes. The following changes were made:
+
+| Dex   | Name | Form | Type of change |
+|:----- |:---- |:---- |:---- |
+| #015 | Beedrill | Mega | New form |
+| #018 | Pidgeot | Mega | New form |
+| #080 | Slowbro | Mega | New form |
+| #208 | Steelix   | | Modification |
+| #208 | Steelix | Mega | New form |
+| #252 | Treecko   | | Modification |
+| #254 | Sceptile | Mega | New form |
+| #256 | Combusken | | Modification |
+| #257 | Blaziken  | | Modification |
+| #260 | Swampert | Mega | New form |
+| #272 | Ludicolo  | | Modification |
+| #274 | Nuzleaf   | | Modification |
+| #275 | Shiftry   | | Modification |
+| #302 | Sableye   | | Modification |
+| #302 | Sableye | Mega | New form |
+| #319 | Sharpedo | Mega | New form |
+| #323 | Camerupt | Mega | New form |
+| #334 | Altaria | Mega | New form |
+| #362 | Glalie | Mega | New form |
+| #373 | Salamence | Mega | New form |
+| #376 | Metagross | | Modification |
+| #376 | Metagross | Mega | New form |
+| #382 | Kyogre | Primal | New form |
+| #383 | Groudon | Primal | New form |
+| #384 | Rayquaza | Mega | New form |
+| #428 | Lopunny | Mega | New form |
+| #475 | Gallade   | | Modification |
+| #475 | Gallade | Mega | New form |
+| #531 | Audino | Mega | New form |
+| #719 | Diancie   | | Modification |
+| #719 | Diancie | Mega | New form |
+| #720 | Hoopa | Unbound | New form |
+
+A number of icons were changed as well. These still need to be added to the repository.
+
 Notes
 -----
 
