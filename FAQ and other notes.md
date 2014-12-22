@@ -69,7 +69,7 @@ ORAS saw a number of icon changes. The following changes were made:
 | #719 | Diancie | Mega | New form |
 | #720 | Hoopa | Unbound | New form |
 
-A number of icons were changed as well. These still need to be added to the repository.
+A number of other icons (rare items, medicine, etc) were changed as well. These still need to be added to the repository.
 
 Notes
 -----
