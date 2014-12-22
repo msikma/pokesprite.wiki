@@ -38,6 +38,7 @@ ORAS saw a number of icon changes. The following changes were made:
 |:----- |:---- |:---- |:---- |
 | #015 | Beedrill | Mega | New form |
 | #018 | Pidgeot | Mega | New form |
+| #025 | Pikachu | Cosplay, Beautiful, Clever, Cool, Cute, Tough | New forms |
 | #080 | Slowbro | Mega | New form |
 | #208 | Steelix   | | Modification |
 | #208 | Steelix | Mega | New form |
