@@ -3,7 +3,7 @@ Frequently Asked Questions
 
 ###### Q: There's not supposed to be a Fighting type HM in Generation VI. Why is there an icon of it?
 
-A: Previous generations did have Rock Smash as an HM rather than a TM. But rather than use an old icon, we've custom made an icon in Generation VI style for consistency purposes, as all other icons are in that same style.
+A: Previous generations did have Rock Smash as an HM rather than a TM. But rather than use an old icon, I've custom made an icon in Generation VI style for consistency purposes, as all other icons are in that same style.
 
 ###### Q: Where did the shiny Pokémon box icons come from?
 
@@ -23,7 +23,7 @@ A: Most are, but some aren't. The goal was to make icons that have the same visu
 
 Occasionally, the design itself also necessitated changes to specific areas rather than simply all pixels with those colors. In short, a good deal of them, particularly in later generations, were more work than just palette swapping.
 
-In any case, we've attempted to maintain the basic visual style.
+In any case, I've attempted to maintain the basic visual style.
 
 ###### Q: Why does this system use JS to make the images show up instead of CSS?
 
@@ -75,7 +75,7 @@ A number of other icons (rare items, medicine, etc) were changed as well.
 Notes
 -----
 
-We've attempted to make the icon package complete and consistent. In the few cases where icons fit multiple categories, we've made duplicates. (Such as *King's Rock*, which can be found under `icons/evo-item` and `icons/hold-item`.)
+I've attempted to make the icon package complete and consistent. In the few cases where icons fit multiple categories, I've made duplicates. (Such as *King's Rock*, which can be found under `icons/evo-item` and `icons/hold-item`.)
 
 Icons of unknown origin:
 
