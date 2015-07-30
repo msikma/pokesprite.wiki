@@ -1,4 +1,4 @@
-__Frequently Asked Questions
+Frequently Asked Questions
 --------------------------
 
 ###### Q: There's not supposed to be a Fighting type HM in Generation VI. Why is there an icon of it?
