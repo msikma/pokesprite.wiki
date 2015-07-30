@@ -1,4 +1,4 @@
-Frequently Asked Questions
+__Frequently Asked Questions
 --------------------------
 
 ###### Q: There's not supposed to be a Fighting type HM in Generation VI. Why is there an icon of it?
@@ -84,3 +84,7 @@ Icons of unknown origin:
 Unofficial icons (see FAQ):
 
 * `icons/hm/fighting.png`
+
+Debugging switches:
+
+* You can use the `--pkmn-range=<a>-<b>` switch to compile an image containing only Pokémon in a certain range. E.g. 1-3 for only 001, 002 and 003.
