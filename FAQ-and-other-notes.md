@@ -72,6 +72,11 @@ ORAS saw a number of icon changes. The following changes were made:
 
 A number of other icons (rare items, medicine, etc) were changed as well.
 
+Changes since SuMo
+------------------
+
+Frankly, I can't be bothered to write a complete update each time I add support for a new game. Suffice it to say that everything that's supposed to be there, is there. If not, please open an issue!
+
 Notes
 -----
 
