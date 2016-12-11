@@ -1,6 +1,14 @@
 Frequently Asked Questions
 --------------------------
 
+###### Q: Why put all these icons in one big image? Isn't it more efficient to keep them in separate files and then only use the ones you need?
+
+When loading an HTML page, the main factor that determines how long it takes is the amount of connections that need to be opened. For each file you include (CSS files, Javascript files, image files—anything), a new connection has to be made to request that file. If the file itself is small, it won't take long to download, but the act of opening the connection and getting the green light to begin transmitting the file's data takes time as well.
+
+For that reason, it's recommended to minimize the amount of files included on a webpage. In the case of images, we can do this by putting them together in one single image, and then having multiple elements refer to different parts of that same image. This way, instead of requesting tons and tons of different images, we only need to request one. Minimizing connections is overwhelmingly the largest factor in reducing load times for websites.
+
+Aside from that, it's useful to have one central location for all these icons.
+
 ###### Q: There's not supposed to be a Fighting type HM in Generation VI. Why is there an icon of it?
 
 A: Previous generations did have Rock Smash as an HM rather than a TM. But rather than use an old icon, I've custom made an icon in Generation VI style for consistency purposes, as all other icons are in that same style.
