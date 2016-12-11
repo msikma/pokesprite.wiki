@@ -11,7 +11,7 @@ A: They were custom made. No Pokémon game has ever had official ones.
 
 ###### Q: Were the icons modified in any way?
 
-A: All icons were, if necessary, padded to the Generation VI icon size of 30x30 (up from 24x24) for consistency purposes.
+A: All icons were, if necessary, padded to the Generation VII icon size of 32x32 (up from 30x30 for Gen VI, and 24x24 before that) for consistency purposes.
 
 ###### Q: What are those Pokémon silhouette icons in the full icon spritesheet?
 
